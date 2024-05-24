@@ -1,4 +1,3 @@
-# Module 1: Course Overview, Mentorship, the Four C’s
 This course is divided into four modules, each seeking to build out a different aspect of your mentorship skills. In this module, we’ll provide an overview of mentorship, introduce you to the objectives of this course, and introduce four core competencies that will be essential to develop as you become a mentor. 
 ## Module 1 Learning Objectives
 Mentors will be able to…
