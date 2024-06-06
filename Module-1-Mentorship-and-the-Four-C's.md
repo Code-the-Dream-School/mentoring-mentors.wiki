@@ -21,18 +21,25 @@ The final evaluation for this course is in Module 4, which contains a series of 
 
 ### What is mentorship? 
 
-The words “mentor” and “mentorship” are tossed around a lot in the business and education worlds, but it’s not always clear what we mean by them. Tracing the history of mentorship, we find this ambiguity even from the beginning of the idea. The English  word “mentor” comes from Homer’s classic Greek epic poem, The Odyssey; Mentor was a character responsible for taking care of Telemachus while Odysseus was away. But the character Mentor was not particularly helpful to Telemachus; the few times he gave good advice, he was actually the goddess Athena in disguise. Two thousand years after Homer, Mentor became a major figure in Enlightenment-era retellings of Greek mythology. 
+Why it matters: The terms “mentor” and “mentorship” are common in business and education, but their meanings are often unclear.
 
-Our modern idea of career mentorship probably comes from medieval apprenticeships sponsored by skilled craftspeople. There is also a long tradition of spiritual mentorship and individual educational mentorship, especially for the wealthy. In recent years, many companies have started mentorship programs to train new employees and build relationships within the company. All these different applications have left us with a word that is frequently used but not always understood. 
+The backstory:
+
+  * Origins: The word “mentor” comes from Homer’s Odyssey, where Mentor was a caretaker for Telemachus, often portrayed by the goddess Athena in disguise.
+  * Evolution: Mentor's role evolved in Enlightenment retellings and influenced medieval apprenticeships and spiritual guides.
+
+Today:
+
+  * Companies use mentorship programs to train employees and build relationships.
+  * The term is used widely but often misunderstood.
 
 **For the purposes of this course, let’s think of a mentor as someone who intentionally guides someone less experienced than them.**
 
-If you’re curious to learn more about the history of mentorship, we recommend [this academic paper](https://files.eric.ed.gov/fulltext/ED378519.pdf) (15 minute read), which helped us think about how mentorship has evolved over time. 
+Dive deeper: [This academic paper](https://github.com/Code-the-Dream-School/mentoring-mentors/wiki/Module-1-Mentorship-and-the-Four-C%27s/_edit#) (15 min read) explores the history and evolution of mentorship.
 
 ### The benefits of mentorship
 
-We believe that mentorship is not only valuable for our students, it benefits the mentor too! 
-Mentors develop their leadership and communication skills, reflect deeply on their own learning process, and gain fulfillment from seeing students grow. The number one joy mentors share with us is the “light bulb” moment that students have when they finally figure out a problem or understand a new concept. 
+Mentorship is not only valuable for our students, it benefits the mentor too!  Mentors develop their leadership and communication skills, reflect deeply on their own learning process, and gain fulfillment from seeing students grow. The number one joy mentors share with us is the “light bulb” moment that students have when they finally figure out a problem or understand a new concept. 
 
 For students, mentors are key to building confidence and offering guidance and support as students approach new and complex topics. Additionally, the opportunity to receive personalized guidance from a potential role model gives students the chance to rapidly progress in their learning. 
 
@@ -76,7 +83,7 @@ Remember your first time learning how to code? How did you feel when you faced y
 
 Put yourself in your student’s shoes and recall the difficulties you faced when you first embarked on your coding journey. A compassionate mentor understands the challenges and frustrations that students face and approaches them with patience and understanding. They listen actively to students' concerns, validate their emotions, offer encouragement and support, and create a safe, supportive environment where students feel valued and understood.
 
-**Approach every interaction with compassion,** from your assignment reviews to Slack messages and meetings with students. This is many students’ first experience with coding; it can be overwhelming, intimidating, and challenging! Be kind with your feedback – sometimes what feels overly kind – in order to make sure they can truly listen to it and be encouraged rather than discouraged. Here are some examples of what compassion looks like in action:
+**Approach every interaction with compassion.** This is many students’ first experience with coding; it can be overwhelming, intimidating, and challenging! Be kind with your feedback – sometimes what feels overly kind – in order to make sure they can truly listen to it and be encouraged rather than discouraged. Here are some examples of what compassion looks like in action:
   * Mentor: "I understand that learning to code can be overwhelming at times. When I was starting out, I remember feeling frustrated with certain concepts too. It's completely normal to encounter challenges along the way. Let's work through this together, and I'm here to support you every step of the way."
   * Mentor: "I noticed you've been struggling with this particular concept. I want you to know that it's okay to feel frustrated. Learning to code is a journey, and everyone progresses at their own pace. Remember, setbacks are just opportunities for growth. Let's take a moment to review the material together, and I'm here to provide guidance whenever you need it."
 
