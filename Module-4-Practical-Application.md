@@ -199,11 +199,11 @@ What should you do next?
 
 It’s a good idea to set clear, respectful expectations with students. Here’s a template for a Slack message you could send in response to this situation: 
 
-> “Hi [Name],
-> I hope you’re doing well. I noticed you’ve booked and then canceled a couple of our sessions lately. I understand things come up sometimes that get in the way of appointments. However, when you book time with me, I block off that time specifically for you. Last minute cancellations make it difficult for me to plan my day effectively.
-> Going forward, I ask that if you book a session with me, please only do so if you’re certain you can make it. If something comes up and you do need to cancel, please try to let me know at least 24 hours in advance when possible. That way I can open up the time slot for another student.
+> _“Hi [Name],_
+> _I hope you’re doing well. I noticed you’ve booked and then canceled a couple of our sessions lately. I understand things come up sometimes that get in the way of appointments. However, when you book time with me, I block off that time specifically for you. Last minute cancellations make it difficult for me to plan my day effectively._
+> _Going forward, I ask that if you book a session with me, please only do so if you’re certain you can make it. If something comes up and you do need to cancel, please try to let me know at least 24 hours in advance when possible. That way I can open up the time slot for another student._
 > 
-> I want to be as available as possible to help you succeed. Working together on keeping our appointments will make that easier. Let me know if you have any questions!”
+> _I want to be as available as possible to help you succeed. Working together on keeping our appointments will make that easier. Let me know if you have any questions!”_
 
 Note that setting proper boundaries is important in a number of situations. If a student books a last-minute session and you have no time to prepare, it’s okay to decline that session. Calendly lets you set a minimum notice for new meetings - use that feature to avoid this situation!
 
