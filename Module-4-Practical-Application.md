@@ -239,13 +239,23 @@ I’ve also had shadowers question the skill of a student in front of everyone, 
 
 Of course, if you recognize any inappropriate behavior then please report it immediately to CTD staff.
 
-Reflect on the mentor session
+#### Reflect on the mentor session
 
 Here’s a short set of reflection questions that will help you determine your mentor philosophy. You don’t need to send your answers anywhere; keep them for yourself as you plan future mentor sessions. 
 
-How did this session make me feel emotionally? Did it feel warm and inviting, or cold and stilted? Why did it feel that way? 
-If I were a student, would I come back to this mentor in the future? Why or why not?
-How did the mentor balance their own subject matter expertise with the need for students to be curious and take on leadership for themselves? 
-What kinds of questions did the mentor ask? 
-Did students seem comfortable to experiment and make mistakes? How did the mentor respond when a student made a mistake? 
-What is one practice or tool I could use from this mentor session in one of my sessions?
+1. How did this session make me feel emotionally? Did it feel warm and inviting, or cold and stilted? Why did it feel that way? 
+2. If I were a student, would I come back to this mentor in the future? Why or why not?
+3. How did the mentor balance their own subject matter expertise with the need for students to be curious and take on leadership for themselves? 
+4. What kinds of questions did the mentor ask? 
+5. Did students seem comfortable to experiment and make mistakes? How did the mentor respond when a student made a mistake? 
+6. What is one practice or tool I could use from this mentor session in one of my sessions?
+
+## Wrap-Up
+
+Congratulations, you’ve completed the mentoring mentors course! We hope that you feel more confident and prepared for taking on leadership in our classes. Let us know what you think about this material by [completing this survey](https://airtable.com/appoSRJMlXH9KvE6w/pagYfdi8wr3CVbxit/form). 
+
+Additionally, we’d love to endorse your newfound mentoring skills on LinkedIn. Upon completing the survey, several CTD staff will reach out to confirm that this is ok with you. 
+
+### Next Steps 
+* We’d love for you to host a group mentor session in a coming CTD class. Your teaching and mentoring skills will be extremely useful for students in these larger sessions. Contact Reid to talk about which class you’d like to be involved in. 
+* Please feel free to hang around in the #ctd-mentoring-mentors Slack channel and participate in conversations with future mentors. Your experience will be invaluable to them!
