@@ -32,9 +32,9 @@ So how do we do this?
 
 Below, Jeff shares some  examples from his experience as an assignment reviewer with Code The Dream.
 
-> As a mentor, it’s up to you to set the stage. Once I know who’s assignments I’ll be reviewing, I like to reach out to the students on Slack, introduce myself, and give an overview of how I’ll be helping them through the course. My message normally looks something like this:
+> _As a mentor, it’s up to you to set the stage. Once I know who’s assignments I’ll be reviewing, I like to reach out to the students on Slack, introduce myself, and give an overview of how I’ll be helping them through the course. My message normally looks something like this:_
 > 
-> “Hey there! I’m Jeff Loucks, and I’ll be reviewing your assignments for this class. I’ll be here for any questions you may have as you’re working through your assignments, so don’t hesitate to reach out at any time! I’m not always at my computer, but when I am I always try to respond as quickly as possible. How are you feeling about everything so far?”
+> _“Hey there! I’m Jeff Loucks, and I’ll be reviewing your assignments for this class. I’ll be here for any questions you may have as you’re working through your assignments, so don’t hesitate to reach out at any time! I’m not always at my computer, but when I am I always try to respond as quickly as possible. How are you feeling about everything so far?”_
 
 Why is this important?
 
